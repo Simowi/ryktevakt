@@ -86,7 +86,7 @@ summary::before{content:"+";margin-right:10px;font-size:20px}details[open]>summa
       <div class="gruppe" id="periode" role="group" aria-label="Periode">
         <button data-v="30" aria-pressed="false">30 dager</button><button data-v="90" aria-pressed="true">90 dager</button><button data-v="365" aria-pressed="false">1 år</button><button data-v="730" aria-pressed="false">2 år</button>
       </div>
-      <label class="sjekk"><input type="checkbox" id="bi"> Ta med saker uten navnet i tittelen</label>
+      <label class="sjekk"><input type="checkbox" id="bi"> Ta med saker som ikke nevner både spilleren og Arsenal i tittelen</label>
     </div>
     <div class="rad" id="nivaer" role="group" aria-label="Kildenivå"></div>
     <div class="graf"><h3 id="t1"></h3><svg id="g1" role="img" aria-labelledby="t1"></svg></div>
@@ -125,20 +125,22 @@ const TYPE = {nyhet:"Nyhet",video:"Video",short:"Trolig Short",innlegg:"Innlegg"
 
 async function json(u){const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()}
 
+const omKlubb = p => cfg.klubb.ord.some(o=>new RegExp("(?<![\\p{L}\\d])"+o,"iu").test(p.tittel)) || cfg.klubb.ord_uten_mellomrom.some(o=>p.tittel.includes(o));
 function filtrert(){
   const ord=S.sok.toLowerCase().split(/\s+/).filter(Boolean);
-  return data.poster.filter(p=>!S.av.has(p.niva)&&(S.bi||p.i_tittel||p.niva==="direkte"||p.endringer?.length)&&
+  return data.poster.filter(p=>!S.av.has(p.niva)&&(S.bi||(p.i_tittel&&omKlubb(p))||p.niva==="direkte"||p.endringer?.length)&&
     ord.every(o=>(p.tittel+" "+p.kilde+" "+(p.person||"")).toLowerCase().includes(o)));
 }
 const median = a => {const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2};
-// En dag er uvanlig når den ligger klart over de 28 foregående dagene. Minst fem saker kreves.
+// En dag er uvanlig når den ligger klart over de 28 foregående dagene. Minst fem saker kreves,
+// og den må være høyere enn alle dager den siste uken, så en lang topp ikke markeres hver dag.
 function topper(poster){
   const t=new Map();for(const p of poster)t.set(p.dag,(t.get(p.dag)||0)+1);
   const ut=new Set();
   for(const[d,n]of t){
     if(n<5)continue;
     const f=Array.from({length:28},(_,i)=>t.get(d-1-i)||0),m=median(f),mad=median(f.map(x=>Math.abs(x-m)));
-    if(n>Math.max(2*m,m+3*1.4826*mad))ut.add(d);
+    if(n>Math.max(2*m,m+3*1.4826*mad,...f.slice(0,7)))ut.add(d);
   }
   return ut;
 }
@@ -209,7 +211,9 @@ function tegn(){
     flis("Videoer siste 7 dager",mellom(vid,0,7),sml(vid)),
     flis("Direkte fra Ornstein og Romano siste 30 dager",mellom(dir,0,30),siste?`Sist: ${siste.person}, ${kort(siste.dag)}`:"Ingen funnet ennå"));
   const bb=bolker(), per=S.periode>90?"uke":"dag";
-  $("t1").textContent=`Nyheter og innlegg per ${per}`;$("t2").textContent=`YouTube-videoer per ${per}`;
+  $("t1").textContent=`Nyheter og innlegg per ${per}`;const utenYt=data.status.some(s=>s.kilde==="YouTube"&&!s.ok)&&!data.poster.some(erVideo);
+  $("t2").textContent=`YouTube-videoer per ${per}`+(utenYt?" (ikke koblet til ennå)":"");
+  if(utenYt)$("fliser").children[1].replaceWith(flis("Videoer siste 7 dager","–","YouTube er ikke koblet til ennå"));
   $("forklaring").textContent="▼ markerer uvanlig mye omtale. Bleke søyler er hentet i ettertid og kan mangle saker. Trykk på en søyle for å se sakene bak.";
   const r1=graf($("g1"),ny,bb), r2=graf($("g2"),vid,bb);
   $("tabell").replaceChildren(el("tr",{},el("th",{},"Periode"),...NIVA.map(([,n])=>el("th",{},n)),el("th",{},"Nyheter i alt"),el("th",{},"Videoer i alt")),

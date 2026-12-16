@@ -10,7 +10,7 @@
       "youtube_sok": ["Nusa Arsenal"]
     }
   ],
-  "klubb": { "navn": "Arsenal", "ord": ["arsenal", "gunners", "gooners", "afc", "arteta"] },
+  "klubb": { "navn": "Arsenal", "ord": ["arsenal", "gunners", "gooners", "afc", "arteta"], "ord_uten_mellomrom": ["阿森纳"] },
   "historikk_maneder": 24,
   "betrodde": [
     {
