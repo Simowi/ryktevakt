@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ryktevakt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#12100f;--flate:#1b1816;--linje:#35302c;--tekst:#f3ece3;--dempet:#aaa096;
+--direkte:#e76624;--gjengitt:#338ced;--etablert:#d28e05;--andre:#9887ef}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tekst);font:16px/1.5 Inter,system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:24px 16px 64px}
+h1,h2,.tall{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;line-height:1;margin:0}
+h1{font-size:clamp(52px,12vw,104px)}
+h2{font-size:30px;margin-bottom:6px}
+p{margin:0}
+.dempet{color:var(--dempet);font-size:14px}
+a{color:inherit;text-underline-offset:3px}
+button,select,input{font:inherit;font-size:15px;color:inherit;background:var(--flate);border:1px solid var(--linje);border-radius:4px;min-height:44px;padding:0 14px}
+button{cursor:pointer}
+button[aria-pressed=true]{background:var(--tekst);color:var(--bg);border-color:var(--tekst)}
+:focus-visible{outline:2px solid var(--direkte);outline-offset:2px}
+.topp{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:24px}
+.rad{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.rad input[type=search]{flex:1 1 220px;min-width:0}
+.gruppe{display:flex}
+.gruppe button{border-radius:0;margin-left:-1px}
+.gruppe button:first-child{border-radius:4px 0 0 4px;margin-left:0}.gruppe button:last-child{border-radius:0 4px 4px 0}
+.niva{display:inline-flex;align-items:center;gap:8px}
+.niva[aria-pressed=false]{color:var(--dempet);text-decoration:line-through}
+button.niva[aria-pressed=true]{background:var(--flate);color:var(--tekst);border-color:var(--dempet)}
+.prikk{width:11px;height:11px;border-radius:2px;flex:none;display:inline-block}
+.sjekk{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px}
+.sjekk input{min-height:0;width:18px;height:18px;accent-color:var(--direkte)}
+.fliser{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--linje);margin:24px 0 36px}
+.flis{padding:18px 16px 18px 0}.flis+.flis{border-left:1px solid var(--linje);padding-left:16px}
+.tall{font-size:60px;margin:6px 0 4px}
+section{margin-bottom:44px}
+.graf{position:relative;background:var(--flate);border-radius:6px;padding:14px 10px 6px;margin-top:12px}
+.graf+.graf{margin-top:10px}
+.graf h3{font-size:15px;font-weight:600;margin:0 0 4px 6px}
+svg{display:block;width:100%;overflow:visible}
+svg text{fill:var(--dempet);font:12px Inter,system-ui,sans-serif}
+.treff{fill:transparent;cursor:pointer}.treff:hover,.treff.valgt{fill:rgba(243,236,227,.09)}
+#tips{position:fixed;z-index:5;pointer-events:none;background:#000;border:1px solid var(--linje);border-radius:4px;padding:10px 12px;font-size:13px;max-width:260px}
+#tips div{display:flex;align-items:center;gap:7px}
+#tips b{margin-left:auto;padding-left:14px;font-variant-numeric:tabular-nums}
+ul{list-style:none;margin:8px 0 0;padding:0}
+li{border-top:1px solid var(--linje);padding:13px 0;overflow-wrap:anywhere}
+li a{font-weight:500;text-decoration:none}li a:hover{text-decoration:underline}
+li .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:3px}
+li .meta span{display:inline-flex;align-items:center;gap:6px}
+s{color:var(--dempet)}
+table{border-collapse:collapse;font-size:14px;width:100%;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:6px 8px;border-bottom:1px solid var(--linje);font-weight:400}
+th:first-child,td:first-child{text-align:left}
+.rull{overflow-x:auto;max-height:380px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:15px}
+summary::before{content:"+";margin-right:10px;font-size:20px}details[open]>summary::before{content:"–"}
+[hidden]{display:none!important}
+@media(max-width:640px){.fliser{grid-template-columns:1fr}.flis,.flis+.flis{border-left:0;padding:12px 0;display:grid;grid-template-columns:84px 1fr;column-gap:12px;align-items:center}
+.flis+.flis{border-top:1px solid var(--linje)}.flis .tall{grid-row:1/3;grid-column:1;margin:0;font-size:52px}.flis p{grid-column:2}}
+</style>
+</head>
+<body>
+<main>
+<div class="topp"><h1>Ryktevakt</h1><p class="dempet" id="oppdatert"></p></div>
+<div class="rad">
+  <div class="gruppe" id="retning" role="group" aria-label="Retning">
+    <button data-v="til" aria-pressed="true">Til Arsenal</button><button data-v="fra" aria-pressed="false">Fra Arsenal</button>
+  </div>
+  <select id="spiller" aria-label="Spiller"></select>
+  <input type="search" id="sok" placeholder="Søk i titler og medier" aria-label="Søk i titler og medier">
+</div>
+<p id="tom" hidden></p>
+<div id="innhold" hidden>
+  <div class="fliser" id="fliser"></div>
+  <section>
+    <h2>Omtale over tid</h2>
+    <p class="dempet" id="forklaring"></p>
+    <div class="rad" style="margin-top:14px">
+      <div class="gruppe" id="periode" role="group" aria-label="Periode">
+        <button data-v="30" aria-pressed="false">30 dager</button><button data-v="90" aria-pressed="true">90 dager</button><button data-v="365" aria-pressed="false">1 år</button><button data-v="730" aria-pressed="false">2 år</button>
+      </div>
+      <label class="sjekk"><input type="checkbox" id="bi"> Ta med saker uten navnet i tittelen</label>
+    </div>
+    <div class="rad" id="nivaer" role="group" aria-label="Kildenivå"></div>
+    <div class="graf"><h3 id="t1"></h3><svg id="g1" role="img" aria-labelledby="t1"></svg></div>
+    <div class="graf"><h3 id="t2"></h3><svg id="g2" role="img" aria-labelledby="t2"></svg></div>
+    <details><summary>Vis tallene som tabell</summary><div class="rull"><table id="tabell"></table></div></details>
+  </section>
+  <section id="omdopt"><h2>Omdøpte videoer</h2><p class="dempet">Titler som er endret etter at Ryktevakt først så videoen.</p><ul></ul></section>
+  <section><h2 id="listetittel">Siste omtale</h2><button id="nullstill" hidden>Vis hele perioden</button><ul id="liste"></ul><button id="mer" hidden>Vis flere</button></section>
+  <section>
+    <h2>Kilder og forbehold</h2>
+    <p class="dempet">Mange saker betyr mye omtale, ikke at ryktet stemmer. «Viser til» settes bare når Ornstein eller Romano er nevnt i tittelen, så noen gjengivelser havner i de to siste gruppene. <a id="trends" target="_blank" rel="noopener">Se søkeinteressen i Google Trends</a></p>
+    <details><summary id="statustittel">Status for kildene</summary><ul id="status"></ul></details>
+  </section>
+</div>
+</main>
+<div id="tips" hidden></div>
+<script>
+"use strict";
+const NIVA = [["direkte","Ornstein og Romano direkte"],["gjengitt","Viser til Ornstein eller Romano"],["etablert","Etablerte medier"],["andre","Andre"]];
+const $ = id => document.getElementById(id);
+const S = {retning:"til", spiller:null, periode:90, sok:"", bi:false, av:new Set(), bolk:null, antall:25};
+let cfg, data = null;
+const DAG = 864e5;
+const osloDag = new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Oslo"});
+const dag = t => osloDag.format(new Date(t));              // 2026-12-16
+const nr = d => Math.round(Date.parse(d+"T00:00:00Z")/DAG); // dagnummer, uavhengig av sommertid
+const dato = (n,o) => new Intl.DateTimeFormat("nb-NO",{timeZone:"UTC",...o}).format(new Date(n*DAG));
+const kort = n => dato(n,{day:"numeric",month:"short"});
+const lang = n => dato(n,{day:"numeric",month:"long",year:"numeric"});
+const tid = t => new Intl.DateTimeFormat("nb-NO",{timeZone:"Europe/Oslo",day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(new Date(t));
+function el(tag, attr={}, ...barn){const e=document.createElement(tag);for(const[k,v]of Object.entries(attr)){if(k==="class")e.className=v;else if(k==="style")e.style.cssText=v;else e.setAttribute(k,v)}e.append(...barn);return e}
+function sv(tag, attr={}, tekst){const e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(const[k,v]of Object.entries(attr))e.setAttribute(k,v);if(tekst!=null)e.textContent=tekst;return e}
+const prikk = n => el("i",{class:"prikk",style:`background:var(--${n})`});
+const erVideo = p => p.type==="video"||p.type==="short";
+const TYPE = {nyhet:"Nyhet",video:"Video",short:"Trolig Short",innlegg:"Innlegg"};
+
+async function json(u){const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw new Error(r.status);return r.json()}
+
+function filtrert(){
+  const ord=S.sok.toLowerCase().split(/\s+/).filter(Boolean);
+  return data.poster.filter(p=>!S.av.has(p.niva)&&(S.bi||p.i_tittel||p.niva==="direkte"||p.endringer?.length)&&
+    ord.every(o=>(p.tittel+" "+p.kilde+" "+(p.person||"")).toLowerCase().includes(o)));
+}
+const median = a => {const b=[...a].sort((x,y)=>x-y),m=b.length>>1;return b.length%2?b[m]:(b[m-1]+b[m])/2};
+// En dag er uvanlig når den ligger klart over de 28 foregående dagene. Minst fem saker kreves.
+function topper(poster){
+  const t=new Map();for(const p of poster)t.set(p.dag,(t.get(p.dag)||0)+1);
+  const ut=new Set();
+  for(const[d,n]of t){
+    if(n<5)continue;
+    const f=Array.from({length:28},(_,i)=>t.get(d-1-i)||0),m=median(f),mad=median(f.map(x=>Math.abs(x-m)));
+    if(n>Math.max(2*m,m+3*1.4826*mad))ut.add(d);
+  }
+  return ut;
+}
+function bolker(){
+  const iDag=nr(dag(Date.now())), b=S.periode>90?7:1, antall=Math.ceil(S.periode/b);
+  return Array.from({length:antall},(_,i)=>{const til=iDag-(antall-1-i)*b;return{fra:til-b+1,til}});
+}
+const bolknavn = b => b.fra===b.til?lang(b.fra):`${kort(b.fra)} – ${lang(b.til)}`;
+
+function graf(svg, poster, bb){
+  const B=Math.max(280,svg.parentNode.clientWidth-20),H=170,V=34,T=20,U=24,w=B-V-4,h=H-T-U;
+  svg.setAttribute("viewBox",`0 0 ${B} ${H}`);svg.replaceChildren();
+  const topp=topper(poster), forste=bb[0].fra, bred=bb[0].til-bb[0].fra+1;
+  const rader=bb.map(()=>({direkte:0,gjengitt:0,etablert:0,andre:0,sum:0}));
+  for(const p of poster){const i=Math.floor((p.dag-forste)/bred);if(rader[i]){rader[i][p.niva]++;rader[i].sum++}}
+  const maks=Math.max(4,...rader.map(r=>r.sum)), steg=[1,2,5,10,20,25,50,100,200,500,1000].find(s=>maks/s<=4)||2000, tak=Math.ceil(maks/steg)*steg;
+  const y=v=>T+h-v/tak*h, slot=w/bb.length, bw=Math.min(24,Math.max(1.5,slot-Math.min(2,slot*.3)));
+  for(let v=0;v<=tak;v+=steg){svg.append(sv("line",{x1:V,x2:B-4,y1:y(v),y2:y(v),stroke:"var(--linje)"}),sv("text",{x:V-7,y:y(v)+4,"text-anchor":"end"},v))}
+  const start=nr(dag(data.startet));
+  rader.forEach((r,i)=>{
+    const x=V+i*slot+(slot-bw)/2;let sum=0;
+    const g=sv("g",{opacity:bb[i].til<start?.5:1});
+    const aktive=NIVA.filter(([n])=>r[n]);
+    aktive.forEach(([n],k)=>{
+      const y0=y(sum),y1=y(sum+r[n]);sum+=r[n];
+      const sist=k===aktive.length-1, hoyde=Math.max(1,y0-y1-(sist?0:2)), yt=y0-hoyde, rr=sist?Math.min(4,bw/2,hoyde):0;
+      g.append(sv("path",{d:`M${x},${y0}V${yt+rr}Q${x},${yt} ${x+rr},${yt}H${x+bw-rr}Q${x+bw},${yt} ${x+bw},${yt+rr}V${y0}Z`,fill:`var(--${n})`}));
+    });
+    svg.append(g);
+    let hopp=false;for(let d=bb[i].fra;d<=bb[i].til;d++)if(topp.has(d))hopp=true;
+    if(hopp){const cx=x+bw/2,ty=y(r.sum)-5;svg.append(sv("path",{d:`M${cx-5},${ty-8}h10l-5,7z`,fill:"var(--tekst)"}))}
+    const t=sv("rect",{x:V+i*slot,y:T-14,width:slot,height:h+14,class:"treff"+(S.bolk&&S.bolk.fra===bb[i].fra?" valgt":"")});
+    const vis=e=>tips(e,bb[i],r,hopp);
+    t.addEventListener("pointermove",vis);t.addEventListener("pointerdown",vis);
+    t.addEventListener("pointerleave",()=>$("tips").hidden=true);
+    t.addEventListener("click",()=>{S.bolk=S.bolk&&S.bolk.fra===bb[i].fra?null:bb[i];S.antall=25;tegn()});
+    svg.append(t);
+  });
+  const n=B<520?3:6;
+  for(let k=0;k<n;k++){const i=Math.round(k*(bb.length-1)/(n-1)),x=V+i*slot+slot/2;
+    svg.append(sv("text",{x,y:H-6,"text-anchor":k===0?"start":k===n-1?"end":"middle"},S.periode>90?dato(bb[i].til,{month:"short",year:"2-digit"}):kort(bb[i].til)))}
+  if(start>bb[0].fra&&start<=bb.at(-1).til){
+    const x=V+(start-bb[0].fra)/bred*slot,h0=x>B/2;
+    svg.append(sv("line",{x1:x,x2:x,y1:T-14,y2:T+h,stroke:"var(--dempet)","stroke-width":1.5,"stroke-dasharray":"6 4","pointer-events":"none"}),
+      sv("text",{x:x+(h0?-6:6),y:T-6,"text-anchor":h0?"end":"start","pointer-events":"none"},"Innsamling startet"));
+  }
+  return rader;
+}
+function tips(e,b,r,hopp){
+  const t=$("tips");t.replaceChildren(el("strong",{},bolknavn(b)));
+  for(const[n,navn]of NIVA)if(r[n])t.append(el("div",{},prikk(n),navn,el("b",{},String(r[n]))));
+  if(!r.sum)t.append(el("div",{},"Ingen treff"));
+  if(hopp)t.append(el("div",{},"▼ Uvanlig mye omtale"));
+  t.hidden=false;
+  t.style.left=Math.max(8,Math.min(e.clientX+14,innerWidth-t.offsetWidth-8))+"px";
+  t.style.top=Math.max(8,e.clientY-t.offsetHeight-14)+"px";
+}
+function flis(navn,tall,under){return el("div",{class:"flis"},el("p",{},navn),el("div",{class:"tall"},String(tall)),el("p",{class:"dempet"},under))}
+function lenke(p){const a=el("a",{target:"_blank",rel:"noopener noreferrer"},p.tittel);if(/^https?:\/\//.test(p.url))a.href=p.url;return a}
+
+function tegn(){
+  const alle=filtrert(), iDag=nr(dag(Date.now())), ny=alle.filter(p=>!erVideo(p)), vid=alle.filter(erVideo);
+  const mellom=(a,f,t)=>a.filter(p=>p.dag>iDag-t&&p.dag<=iDag-f).length;
+  const sml=a=>`${mellom(a,7,14)} uken før`;
+  const dir=alle.filter(p=>p.niva==="direkte"), siste=dir[0];
+  $("fliser").replaceChildren(
+    flis("Nyheter og innlegg siste 7 dager",mellom(ny,0,7),sml(ny)),
+    flis("Videoer siste 7 dager",mellom(vid,0,7),sml(vid)),
+    flis("Direkte fra Ornstein og Romano siste 30 dager",mellom(dir,0,30),siste?`Sist: ${siste.person}, ${kort(siste.dag)}`:"Ingen funnet ennå"));
+  const bb=bolker(), per=S.periode>90?"uke":"dag";
+  $("t1").textContent=`Nyheter og innlegg per ${per}`;$("t2").textContent=`YouTube-videoer per ${per}`;
+  $("forklaring").textContent="▼ markerer uvanlig mye omtale. Bleke søyler er hentet i ettertid og kan mangle saker. Trykk på en søyle for å se sakene bak.";
+  const r1=graf($("g1"),ny,bb), r2=graf($("g2"),vid,bb);
+  $("tabell").replaceChildren(el("tr",{},el("th",{},"Periode"),...NIVA.map(([,n])=>el("th",{},n)),el("th",{},"Nyheter i alt"),el("th",{},"Videoer i alt")),
+    ...bb.map((b,i)=>[b,r1[i],r2[i]]).filter(([,a,c])=>a.sum+c.sum).reverse().map(([b,a,c])=>el("tr",{},el("td",{},bolknavn(b)),...NIVA.map(([n])=>el("td",{},String(a[n]+c[n]))),el("td",{},String(a.sum)),el("td",{},String(c.sum)))));
+  const endr=alle.flatMap(p=>(p.endringer||[]).map(e=>({p,e}))).sort((a,b)=>b.e.oppdaget.localeCompare(a.e.oppdaget)).slice(0,20);
+  $("omdopt").querySelector("ul").replaceChildren(...(endr.length?endr.map(({p,e})=>el("li",{},el("s",{},e.fra),el("br"),lenke({...p,tittel:e.til}),el("div",{class:"meta dempet"},el("span",{},p.kilde),el("span",{},"Oppdaget "+tid(e.oppdaget))))):[el("li",{class:"dempet"},"Ingen ennå. Endringer kan bare oppdages fra innsamlingen startet.")]));
+  const valgt=S.bolk||{fra:bb[0].fra,til:iDag}, liste=alle.filter(p=>p.dag>=valgt.fra&&p.dag<=valgt.til);
+  $("listetittel").textContent=S.bolk?bolknavn(S.bolk):"Siste omtale";$("nullstill").hidden=!S.bolk;
+  $("liste").replaceChildren(...(liste.length?liste.slice(0,S.antall).map(p=>el("li",{},lenke(p),el("div",{class:"meta dempet"},
+    el("span",{},prikk(p.niva),p.niva==="direkte"?`${p.person} direkte`:p.niva==="gjengitt"?`Viser til ${p.person}`:p.niva==="etablert"?"Etablert medium":"Andre"),
+    el("span",{},p.kilde),el("span",{},TYPE[p.type]),el("span",{},tid(p.publisert)),
+    ...(erVideo(p)?[el("span",{},p.visninger.toLocaleString("nb-NO")+" visninger")]:[])))):[el("li",{class:"dempet"},"Ingen treff med disse filtrene.")]));
+  $("mer").hidden=liste.length<=S.antall;
+}
+
+async function velg(){
+  const liste=cfg.spillere.filter(s=>s.retning===S.retning), sp=liste.find(s=>s.id===S.spiller)||liste[0];
+  $("spiller").replaceChildren(...liste.map(s=>el("option",{value:s.id},`${s.navn} (${s.klubb})`)));
+  $("spiller").hidden=!liste.length;S.bolk=null;S.antall=25;
+  const tom=m=>{$("tom").textContent=m;$("tom").hidden=false;$("innhold").hidden=true;$("oppdatert").textContent=""};
+  if(!sp)return tom(S.retning==="fra"?"Ingen Arsenal-spillere følges ennå.":"Ingen spillere følges ennå.");
+  S.spiller=$("spiller").value=sp.id;
+  let d;try{d=await json(`data/${sp.id}.json`)}catch{return tom("Første innsamling er ikke ferdig ennå. Prøv igjen om noen minutter.")}
+  if(S.spiller!==sp.id)return;
+  data=d;data.poster.forEach(p=>p.dag=nr(dag(p.publisert)));
+  $("oppdatert").textContent="Oppdatert "+tid(d.oppdatert);$("tom").hidden=true;$("innhold").hidden=false;
+  $("trends").href="https://trends.google.com/trends/explore?date=today%2012-m&q="+encodeURIComponent(`${sp.navn},${sp.navn} Arsenal`);
+  const feil=d.status.filter(s=>!s.ok).length;
+  $("statustittel").textContent=feil?`Status for kildene: ${feil} av ${d.status.length} svarte ikke sist`:"Status for kildene: Alle svarte sist";
+  $("status").replaceChildren(...d.status.map(s=>el("li",{},`${s.ok?"✓":"✕"} ${s.kilde}`,el("div",{class:"dempet"},s.melding))));
+  tegn();
+}
+function valg(id,felt,tall){$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  $(id).querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));S[felt]=tall?+b.dataset.v:b.dataset.v;S.bolk=null;S.antall=25;tall?tegn():velg()})}
+valg("retning","retning");valg("periode","periode",true);
+$("spiller").onchange=e=>{S.spiller=e.target.value;velg()};
+$("sok").oninput=e=>{S.sok=e.target.value;S.bolk=null;if(data&&!$("innhold").hidden)tegn()};
+$("bi").onchange=e=>{S.bi=e.target.checked;tegn()};
+$("mer").onclick=()=>{S.antall+=25;tegn()};
+$("nullstill").onclick=()=>{S.bolk=null;S.antall=25;tegn()};
+for(const[n,navn]of NIVA){const b=el("button",{class:"niva","aria-pressed":"true"},prikk(n),navn);
+  b.onclick=()=>{S.av.has(n)?S.av.delete(n):S.av.add(n);b.setAttribute("aria-pressed",!S.av.has(n));tegn()};$("nivaer").append(b)}
+let vent;addEventListener("resize",()=>{clearTimeout(vent);vent=setTimeout(()=>{if(data&&!$("innhold").hidden)tegn()},150)});
+addEventListener("scroll",()=>$("tips").hidden=true,{passive:true});
+json("config.json").then(c=>{cfg=c;return velg()}).catch(()=>{$("tom").textContent="Siden kunne ikke lastes.";$("tom").hidden=false});
+</script>
+</body>
+</html>

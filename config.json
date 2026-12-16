@@ -1,0 +1,56 @@
+{
+  "spillere": [
+    {
+      "id": "antonio-nusa",
+      "navn": "Antonio Nusa",
+      "klubb": "RB Leipzig",
+      "retning": "til",
+      "sokenavn": "Nusa",
+      "utelat": ["nusa penida", "nusa dua", "nusa tenggara", "nusa lembongan"],
+      "youtube_sok": ["Nusa Arsenal"]
+    }
+  ],
+  "klubb": { "navn": "Arsenal", "ord": ["arsenal", "gunners", "gooners", "afc", "arteta"] },
+  "historikk_maneder": 24,
+  "betrodde": [
+    {
+      "navn": "David Ornstein",
+      "sokeord": ["ornstein"],
+      "hjem_domener": ["nytimes.com", "theathletic.com", "skysports.com"],
+      "hjem_kanaler": ["the-athletic", "sky-pl", "sky-news"],
+      "bluesky": "david-ornstein.bsky.social"
+    },
+    {
+      "navn": "Fabrizio Romano",
+      "sokeord": ["fabrizio romano", "romano"],
+      "hjem_domener": [],
+      "egen_kanal": "romano"
+    }
+  ],
+  "youtube_kanaler": [
+    { "id": "the-athletic", "navn": "The Athletic", "fra_video": "i6C8BXM73fg" },
+    { "id": "romano", "navn": "Fabrizio Romano", "handle": "@FabrizioRomano" },
+    { "id": "sky-pl", "navn": "Sky Sports Premier League", "handle": "@skysportspremierleague" },
+    { "id": "sky-news", "navn": "Sky Sports News", "handle": "@SkySportsNews" },
+    { "id": "aftv", "navn": "AFTV", "handle": "@AFTV" }
+  ],
+  "google_nyheter": [
+    { "navn": "Engelsk", "hl": "en-GB", "gl": "GB", "ceid": "GB:en" },
+    { "navn": "Norsk", "hl": "no", "gl": "NO", "ceid": "NO:no" },
+    { "navn": "Tysk", "hl": "de", "gl": "DE", "ceid": "DE:de" }
+  ],
+  "rss": [
+    { "navn": "The Athletic", "domene": "nytimes.com", "url": "https://www.nytimes.com/athletic/rss/football/arsenal/" },
+    { "navn": "The Guardian", "domene": "theguardian.com", "url": "https://www.theguardian.com/football/arsenal/rss" },
+    { "navn": "BBC Sport", "domene": "bbc.co.uk", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml" },
+    { "navn": "Sky Sports", "domene": "skysports.com", "url": "https://www.skysports.com/rss/11095" },
+    { "navn": "Arseblog News", "domene": "arseblog.news", "url": "https://arseblog.news/feed/" }
+  ],
+  "etablerte_domener": [
+    "bbc.co.uk", "bbc.com", "skysports.com", "theguardian.com", "telegraph.co.uk", "thetimes.com", "thetimes.co.uk",
+    "independent.co.uk", "standard.co.uk", "nytimes.com", "theathletic.com", "espn.com", "espn.co.uk", "reuters.com",
+    "apnews.com", "kicker.de", "sport.sky.de", "sky.de", "lequipe.fr", "nrk.no", "vg.no", "tv2.no", "dagbladet.no",
+    "aftenposten.no", "nettavisen.no"
+  ],
+  "etablerte_kanaler": ["the-athletic", "sky-pl", "sky-news"]
+}
