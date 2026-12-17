@@ -1,12 +1,12 @@
 {
  "spiller": "Antonio Nusa",
  "startet": "2026-12-16T14:05:47Z",
- "oppdatert": "2026-12-16T22:39:01Z",
+ "oppdatert": "2026-12-17T05:55:35Z",
  "status": [
   {
    "kilde": "RSS: The Athletic",
    "ok": true,
-   "melding": "1 nye"
+   "melding": "0 nye"
   },
   {
    "kilde": "RSS: The Guardian",
@@ -31,7 +31,7 @@
   {
    "kilde": "Google Nyheter: Engelsk",
    "ok": true,
-   "melding": "8 nye"
+   "melding": "5 nye"
   },
   {
    "kilde": "Google Nyheter: Norsk",
@@ -41,7 +41,7 @@
   {
    "kilde": "Google Nyheter: Tysk",
    "ok": true,
-   "melding": "4 nye"
+   "melding": "0 nye"
   },
   {
    "kilde": "Bluesky: David Ornstein",
@@ -55,6 +55,34 @@
   }
  ],
  "poster": [
+  {
+   "id": "3c55f1cfa0d2de",
+   "type": "nyhet",
+   "tittel": "Six Cheaper Alternatives Arsenal Could Sign Instead of Antonio Nusa",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbEVnTGlZb2FQS1BMbF9tZklobUhVemo0UFdGenFZenhxR3BqV1FvV2pJTVFNSDhKQU9xRDN2OXBoQ3BaemQ5M3NMMUxsUEZES1gyMUFMc2NqUm0zVTJha3psQ0Z4UkNCQmx5T1JieS1senJHRFhnUFJCU01GN2lpLU5uWktGQl9JX25fN1F2eDNIVzVRdUplNTZaaEdvTnVmYjdTQTZUMUp2dTdBV0xkag?oc=5",
+   "kilde": "FotMob",
+   "domene": "fotmob.com",
+   "publisert": "2026-12-17T02:06:49Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
+  },
+  {
+   "id": "7e55aef6428063",
+   "type": "nyhet",
+   "tittel": "Six Cheaper Alternatives Arsenal Could Sign Instead of Antonio Nusa",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTF8yUVpjVHhkWTkzX21FY0k2T3hWSGVPM0plYWhjTk53SDViMXhGNUs3bHRjRVg0YVB1QXlSR0xMVko1ZHA5SkYwbDJYRU1MNk8xOXdFNldPU1RRbjNvYXFPdVU2cjhhX2NkVmJZR3VtZHh2aXlHSVdSMGVoQ0U0dkV2QXl0VXM?oc=5",
+   "kilde": "Sports Illustrated",
+   "domene": "si.com",
+   "publisert": "2026-12-17T02:00:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
+  },
   {
    "id": "c68be72d9ad4a5",
    "type": "nyhet",
@@ -82,6 +110,20 @@
    "niva": "etablert",
    "person": null,
    "funnet": "2026-12-16T22:39:01Z"
+  },
+  {
+   "id": "4d196e58466933",
+   "type": "nyhet",
+   "tittel": "Arsenal Could Face a Major Hurdle in Signing Antonio Nusa",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTdEbGVsMWdnUmxpeERvc25abVZTdTlmcFF2d1QxUDFiWVBNeVBVbFkxVGdFZEdnT1JDVWVZZXEwWlhXUFU2Zm04ckx4cVFoSEFqTFRESEt0YUlGaldQT0ZjeGJCSjV3TWkyMEtXTVRvUWFoY3ZRN2ZIQnZiZkFDbGJySW94dmxfZUltQnBmNnl0NnlDMzhr?oc=5",
+   "kilde": "GiveMeSport",
+   "domene": "givemesport.com",
+   "publisert": "2026-12-16T19:15:15Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
   },
   {
    "id": "3f84b1424aa356",
@@ -924,6 +966,20 @@
    "funnet": "2026-12-16T14:05:47Z"
   },
   {
+   "id": "c09860ad5e555d",
+   "type": "nyhet",
+   "tittel": "Arsenal targeting Antonio Nusa in January transfer window as multiple exit decisions loom",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2FHSUM3R1M5b1Jmblp3Z2VudE5FTGx4a0lacG5JUmdPRDVWbXViTmNiVHBobHRIei1RSFdWYjhFcUZveWlHeVNybEJ2ZGNiNHhKTkxEclg2UXBLRC1iNFJaLUdoc2Fsa0txQ3hESkpCOXVOS29kX3FhRmt5NGZjY0ExTmNOczdSZklZTHBn?oc=5",
+   "kilde": "Yahoo",
+   "domene": "malaysia.news.yahoo.com",
+   "publisert": "2026-12-15T22:28:03Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
+  },
+  {
    "id": "ec05d6f005a261",
    "type": "nyhet",
    "tittel": "Liverpool eye Newcastle's Willock - Wednesday's gossip",
@@ -1202,6 +1258,20 @@
    "niva": "gjengitt",
    "person": "David Ornstein",
    "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
+   "id": "d06d7a478e6d70",
+   "type": "nyhet",
+   "tittel": "David Ornstein Reveals Arsenal's Stance on Antonio Nusa Ahead of January Window",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUWlfb1hjcGxSTWJTcEc0ZzYzTVJtMDI2NE1OYXRQTVJJM2NSeldWR3ppUW14b3BONG5QV2o4emJLUmxIZmNKRm9jUlVaRnZzWGh0OC1uak5iRnZ5UHdGb3FIZWJEYVh0X2Y2ZGtuelkyUlFQODgzcVV0c0RDTWFudk5JVHJaeHN6ZGdYOS0tTEh4aGdjSXlmZFZB?oc=5",
+   "kilde": "Yahoo Sports",
+   "domene": "sports.yahoo.com",
+   "publisert": "2026-12-15T16:16:50Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "gjengitt",
+   "person": "David Ornstein",
+   "funnet": "2026-12-17T05:55:35Z"
   },
   {
    "id": "3879ca472fb497",
@@ -1650,6 +1720,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
+   "id": "ee120ff7766a06",
+   "type": "nyhet",
+   "tittel": "Arsenal har hatt direkte samtaler med Atlético Madrid om Alex Baena",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41X25kY3h1TWV3R3Z3LWV1My1ULXItandCbWVGeFpEd1RBLTllby1GMFFvRlRIeGtBU21aZEE2a2E1VXNTNS1EN3Z3b0daVFk?oc=5",
+   "kilde": "懂球帝",
+   "domene": "m.dongqiudi.com",
+   "publisert": "2026-12-15T10:11:47Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
   },
   {
    "id": "dbfb24827289e7",
@@ -2478,20 +2562,6 @@
    "funnet": "2026-12-16T22:39:01Z"
   },
   {
-   "id": "d853ffb5d63d0f",
-   "type": "nyhet",
-   "tittel": "Arsenal choose FOUR top priority January targets as Kroenke 'green lights' two transformative signings",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV19ILWZxV2ZwNjByd082di10TXlNLWl2Nzc2Smp5TnFRUkwzUlZXR2FnaHduOWpkdXRrNE41NGttUHhnVFlhMm5WZndiU2Z0OGpMWHQwSEFucTgxeWxJSE5LSjNPS09sRVFxYzE3cV9KYWZ2bGxDMWltc3hvWGE4V245c3B6U0hGZVJwZGdneTZlNWhTWDdsNl9QMVpTUmpSdUFZa3ZVeFNkZjF3cjhETnRlSWFYdw?oc=5",
-   "kilde": "Football365",
-   "domene": "football365.com",
-   "publisert": "2026-12-14T11:04:00Z",
-   "via": "Google Nyheter",
-   "i_tittel": false,
-   "niva": "andre",
-   "person": null,
-   "funnet": "2026-12-16T14:05:47Z"
-  },
-  {
    "id": "b7b1687711df35",
    "type": "nyhet",
    "tittel": "Arsenal reach decision on signing £83.5m top target as Tottenham talks confirmed",
@@ -2744,6 +2814,20 @@
    "funnet": "2026-12-16T14:05:47Z"
   },
   {
+   "id": "d853ffb5d63d0f",
+   "type": "nyhet",
+   "tittel": "Arsenal choose FOUR top priority January targets as Kroenke 'green lights' two transformative signings",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV19ILWZxV2ZwNjByd082di10TXlNLWl2Nzc2Smp5TnFRUkwzUlZXR2FnaHduOWpkdXRrNE41NGttUHhnVFlhMm5WZndiU2Z0OGpMWHQwSEFucTgxeWxJSE5LSjNPS09sRVFxYzE3cV9KYWZ2bGxDMWltc3hvWGE4V245c3B6U0hGZVJwZGdneTZlNWhTWDdsNl9QMVpTUmpSdUFZa3ZVeFNkZjF3cjhETnRlSWFYdw?oc=5",
+   "kilde": "Football365",
+   "domene": "football365.com",
+   "publisert": "2026-12-13T12:22:01Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
    "id": "9259fc824769da",
    "type": "nyhet",
    "tittel": "Arsenal lead race to sign Antonio Nusa despite Liv… | Yalla Shoot",
@@ -2896,6 +2980,20 @@
    "niva": "etablert",
    "person": null,
    "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
+   "id": "247ef8e863fd16",
+   "type": "nyhet",
+   "tittel": "Arsenal klar til å betale 80 mill. euro for Alex Baena i januar",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94bDJpVFlFV25CRks3R1BuTjZNcHlrbzBra3h0U05KaEpsZnh2MVVpNnRLNDlHbExhTjdzaTJiWXZ6VU94R3VXZlRscGVteEE?oc=5",
+   "kilde": "懂球帝",
+   "domene": "m.dongqiudi.com",
+   "publisert": "2026-12-12T23:16:34Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T05:55:35Z"
   },
   {
    "id": "5d06859f33ce40",
@@ -5113,7 +5211,7 @@
    "id": "ea0cc0cd7075b3",
    "type": "nyhet",
    "tittel": "Transfer news LIVE: Arsenal get major double boost; huge Man Utd twist",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS3paWjBiRzZVbkVEWlB6QTJObE9yaXJNVkV1cjBxMnRrd1J1b01iRW5qRjQ2SEJDT3JqeXpFYi1Nc3VVOG1kYmwyaGVMeldibUNhcmRzbmFOX25raHlkcmFPQkJSRjRaWXlMd2Z3TndLNUhsT1NJeDJ5aHdEbm9LVE9vSk9EbXpzSVdkUEt1ajFVMmhWNnZ4djAwYkpJN3dGQ0FUYnFjLWVjSm15LV9pR1dpeWh2TjFtR1otMF8wNVFSWXZOSjlpTDY4eS1jME5uRmFEaUJib28?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFZHTzBPdEV1QzJlMFlOVnVWU2QyeWtjQmx6V1NXOU1nVGNOYjhTbnVmWUxuYzBtcTFHUVJub1ZPZV9EM1prdzlHblluSWxuM1hZUzlPdkZwTG5RdllUNUs3MTRMWXpYTWEyai1yVERwVm5aQ0djc0FvWm9pQjAtTUV1UUZ6QjlQbm9lMG9CYUxlMTAzNmdUNWZmN29nVE9EUjlOOFFfYUJMSldhQldES09nZTJyR3Uxa2doNmEtSmJjanNEWndWbHRjZHdXMjZZd0lzUjNpeUQ?oc=5",
    "kilde": "London Evening Standard",
    "domene": "standard.co.uk",
    "publisert": "2026-12-09T15:48:44Z",
