@@ -1,7 +1,7 @@
 {
  "spiller": "Antonio Nusa",
  "startet": "2026-12-16T14:05:47Z",
- "oppdatert": "2026-12-18T17:43:53Z",
+ "oppdatert": "2026-12-18T22:01:39Z",
  "status": [
   {
    "kilde": "RSS: The Athletic",
@@ -26,22 +26,22 @@
   {
    "kilde": "RSS: Arseblog News",
    "ok": true,
-   "melding": "1 nye"
+   "melding": "0 nye"
   },
   {
    "kilde": "Google Nyheter: Engelsk",
    "ok": true,
-   "melding": "17 nye"
+   "melding": "5 nye"
   },
   {
    "kilde": "Google Nyheter: Norsk",
    "ok": true,
-   "melding": "3 nye"
+   "melding": "1 nye"
   },
   {
    "kilde": "Google Nyheter: Tysk",
-   "ok": true,
-   "melding": "1 nye"
+   "ok": false,
+   "melding": "news.google.com svarte 429"
   },
   {
    "kilde": "Bluesky: David Ornstein",
@@ -55,6 +55,76 @@
   }
  ],
  "poster": [
+  {
+   "id": "949e5ee1a8a733",
+   "type": "nyhet",
+   "tittel": "Should Arsenal Wait for Antonio Nusa or Sign Another Winger in January?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlbDRaSllPNUVCd09iS0xPdlNXOHdXa3JTWFZXTjR5U1BoRFRSYlpKbzNsOTFPN04tZFVnSDFzSThHdzZUVjlKci0wWGFJNmtQWElnZkhORXZzYWZnRnZkRl9BY0NkeFJEOFZHX1FCLUV0ZWRLRTE3T04yVld1QzQ?oc=5",
+   "kilde": "Sports Illustrated",
+   "domene": "si.com",
+   "publisert": "2026-12-18T21:00:01Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
+  {
+   "id": "cbd9d51850f3a2",
+   "type": "nyhet",
+   "tittel": "Arsenal Transfer News Today: Antonio Nusa agreement as Arteta confirms talks",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZUZfRmlMNmpHRTFLZDFtTzhJZFJzVUlTMHFzMnk4SU1pbFhEV3lvWVNObW9abUh5TlJnN3NCOVRMdDJQWXlaUnpNQkt5c1lSd2lyZG5od0toVnNLSnVYM3ZDblBpYnNJQTV3YS1BNHZ6Znp1blpCX29Vb1EwZkMzRG5ZS3A2dmwtaFhzZnR4TGU3S0lLajJjdFFGdEtqUWRLUUliNlQ5OE0yeGl1TldQdHp6aVoxNE1Rekx4dFkxMDlGaFAzZjk3YkNnZ0dxcW5pODhQVUVlZ0pncXJXU3g2andKWGZKUU1OajJ5NkFvMA?oc=5",
+   "kilde": "FootballTransfers.com",
+   "domene": "footballtransfers.com",
+   "publisert": "2026-12-18T20:01:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
+  {
+   "id": "f824f510588472",
+   "type": "nyhet",
+   "tittel": "Arsenal dealt January transfer blow as Bayern target Havertz - Euro Transfer News",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQjZ6RHFKMDJYMmFqdGEzV1czMktvbllSU0otVEVKWEtHdjVSTlFaejVOQ1JGWW1iczBPMjRxVURVLW5uYkhQRld6ZDdfOGZYTmluSzRWWm12NWVHRXdNdDFyd1NVclZVZ1k4Zm43T0Mza0t6TTI5THZlTVo4RTFvSHEzUjBXUTZVTG1nN3hjWk4zZENZaFZ3NjV2RzRVZEVvY1I2dTZRRUV0R0hTRS1zQWM3SkktaWNzNWw3bHBMUmFNUG1pZmVUYV9Sa3dDMUhROWxPWmtISmNOc0QtSGJhTGU4VHg5Nl81YVQ0SGpjb1pDOVZFNi11RkJyRGd3NXc?oc=5",
+   "kilde": "TNT Sports",
+   "domene": "tntsports.co.uk",
+   "publisert": "2026-12-18T18:02:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
+  {
+   "id": "700dbc5801a790",
+   "type": "nyhet",
+   "tittel": "Arsenal vil hente venstreving i januar – Nusa topper lista og kan koste over £100 mill.",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vb0FFWkF0Z1JCenhmYTl4VmZ2RWNDT1pXOWxLX3ZEMXo5dUpBaEVqTGhkUnB3OW5LTDE1N1BCdzA0QmFMUG9UTVNkZ01Jc1U?oc=5",
+   "kilde": "懂球帝",
+   "domene": "m.dongqiudi.com",
+   "publisert": "2026-12-18T17:44:38Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
+  {
+   "id": "ae7efcabf2f659",
+   "type": "nyhet",
+   "tittel": "Arsenal make breakthrough in pursuit of £84m-rated Chelsea, Liverpool and Tottenham target",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeEloQTlaUlJrdC0yQWZBQmpOZUlpZkpzdlVFeURUWkFkNVNCRzdFRGNZNUNrZUw4dGlHU3pXNkxKTHgwR3RHbVVvdmlZY1dodHpwNjg1TE1HOWZKNjNXUVc3V2VFYlItQkJnMVVlZ001X3FXSHhkRXVNT0NKNXZnMHNwTENTdXc0Z21LaWxGSmZ2dlRyc2hkaUtDZFFLZFlqd2RYbFZxU092YXlHeWc5WFFLX25WbmM1VVhiLUNSVlZoT09ZbkRCYm5YMVFhSkJCcUtPdG1Td0FBSXYxN1BWT1VPaVg5WHZKcW1waWhnM0xTeFE?oc=5",
+   "kilde": "LiveScore",
+   "domene": "livescore.com",
+   "publisert": "2026-12-18T16:10:40Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
   {
    "id": "a9322d75cba8cc",
    "type": "nyhet",
@@ -87,7 +157,7 @@
    "id": "d75ce8c9b2c22a",
    "type": "nyhet",
    "tittel": "Mikel Arteta sends Arsenal owners transfer message and confirms Gunners in talks over deal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGxEd3Q0aVB1UVl1UVlFOUdMT2s3RHNUUnRnV19rWTNuTDNSbHdiLVhMTGFfWWhYUWpZemlfR2gtcWZmZHkyMnp1cjQxckpmbFNwTWcwY0Vnbkh2cV90VzJiRjNraTlVdXBBNm9Yb3JNd0tmMGFscElhc0psQnVkTmxnUU5MX081cTZGTG9rRHdLb19vWW5BaGFWTXZtOGV6?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGxEd3Q0aVB1UVl1UVlFOUdMT2s3RHNUUnRnV19rWTNuTDNSbHdiLVhMTGFfWWhYUWpZemlfR2gtcWZmZHkyMnp1cjQxckpmbFNwTWcwY0Vnbkh2cV90VzJiRjNraTlVdXBBNm9Yb3JNd0tmMGFscElhc0psQnVkTmxnUU5MX081cTZGTG9rRHdLb19vWW5BaGFWTXZtOGV60gGmAUFVX3lxTE90cWQxS1hOeXBsU05uT2pDcUtvZXNKUk9DZTc2VW15MW5ZdHo5YXkzWUpiSFNZZmUteHljZnQxaUJna25CdjVBcnNBam1RendEbWhGN2tCQTNMLW0tbjJadkZYRDVYQ18zNmF5R3BRc1MtamxjNFNwbzJWSzBMbktMUjU2aU85N1Mzc2VDOU9mdFFIaEVUY1FiWkRoS1VwbGhpU3d4anc?oc=5",
    "kilde": "The Mirror",
    "domene": "mirror.co.uk",
    "publisert": "2026-12-18T14:34:00Z",
@@ -161,20 +231,6 @@
    "kilde": "Football London",
    "domene": "football.london",
    "publisert": "2026-12-18T12:16:41Z",
-   "via": "Google Nyheter",
-   "i_tittel": true,
-   "niva": "andre",
-   "person": null,
-   "funnet": "2026-12-18T17:43:53Z"
-  },
-  {
-   "id": "6032fb97d9b01f",
-   "type": "nyhet",
-   "tittel": "Arsenal: £108m Vinicius Junior deal tipped to reignite amid Antonio Nusa concern",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjVrTlZ0RVI3ck83Y011c25CR3BhbW1Ga21MT2VITDd3ZXBHNnRLTXk3UzVGaDBtY2xxaklSMFNEdUNyd0MxTm1NQ2hJbFkxQzlwTmZld0tWZVJ3NDQ4dnFVdzdMSU1wUFNMb1ZPTTQ0Zk10VEZpWDVnYlhzRWsxaDkxaGVJZUp0QUZfNnhPRUx3N0EwQzFoOTZDLW9aSVhMSE1ndi1nejY?oc=5",
-   "kilde": "Football365",
-   "domene": "football365.com",
-   "publisert": "2026-12-18T12:15:19Z",
    "via": "Google Nyheter",
    "i_tittel": true,
    "niva": "andre",
@@ -259,6 +315,20 @@
    "kilde": "Arsenal Insider",
    "domene": "arsenalinsider.com",
    "publisert": "2026-12-18T10:00:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T17:43:53Z"
+  },
+  {
+   "id": "6032fb97d9b01f",
+   "type": "nyhet",
+   "tittel": "Arsenal: £108m Vinicius Junior deal tipped to reignite amid Antonio Nusa concern",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVjVrTlZ0RVI3ck83Y011c25CR3BhbW1Ga21MT2VITDd3ZXBHNnRLTXk3UzVGaDBtY2xxaklSMFNEdUNyd0MxTm1NQ2hJbFkxQzlwTmZld0tWZVJ3NDQ4dnFVdzdMSU1wUFNMb1ZPTTQ0Zk10VEZpWDVnYlhzRWsxaDkxaGVJZUp0QUZfNnhPRUx3N0EwQzFoOTZDLW9aSVhMSE1ndi1nejY?oc=5",
+   "kilde": "Football365",
+   "domene": "football365.com",
+   "publisert": "2026-12-18T09:59:23Z",
    "via": "Google Nyheter",
    "i_tittel": true,
    "niva": "andre",
@@ -560,6 +630,20 @@
    "funnet": "2026-12-18T09:39:57Z"
   },
   {
+   "id": "732cb033fa4451",
+   "type": "nyhet",
+   "tittel": "Arsenal strike ‘agreement’ over sensational Antonio Nusa deal – top source",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0RfVnp1Z0Z6NzUwOEd2VE1mNHgySXZ1eEYwSkRMNjlKWDl3ejVxc2FaWDlpaWMzX0dKcHY4UHBRdjJDRXFvaVF2RGFNcW03MDdKcG9nSTNNUUFXQlJ6bHVsT1JCNUFTNlhHc0gwOThrSy00dS1pODZWNnp1SWNJVU1WdTRBMVFSQjBDY1hBZGQxdnNxblQta080QXR4VlM5eEU1UFA0Ukg2RHpLSGE0SDFsdVlOQzBwZklXQjFKaWpPcTRlMXc?oc=5",
+   "kilde": "NewsBreak: Local News & Alerts",
+   "domene": "newsbreak.com",
+   "publisert": "2026-12-18T00:11:42Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T22:01:39Z"
+  },
+  {
    "id": "d7734beca12d53",
    "type": "nyhet",
    "tittel": "Ny overgangsbeskjed om Nusa",
@@ -812,20 +896,6 @@
    "funnet": "2026-12-17T19:45:37Z"
   },
   {
-   "id": "982d86a6e95fa9",
-   "type": "nyhet",
-   "tittel": "Arsenal and Antonio Nusa 'reach agreement' as RB Leipzig chief speaks out on January deal",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTFAtSTNNbjhPLWxLMWk1WTZXY1k5eDNGRmVsQnI1QUxJWVVNQ1ZVbW9DZEozVjA2LVdzYTNKNmtFMUlzWDNObHJZQmwta3pwNE9INzZYbWFKNjd6ZlloMmI3cThuOFQ5aFA2TnU1UVNiSUtvSmJMRHQzZnM5NDh3TG5IaGJ2YVdVQ0FsVF93RExkZmEtc3BKRGFDMGNGd9IBowFBVV95cUxOdGhzWFJMaGZ1SXdWOGpKNUptclRkdjd4YjJwR1loSnQ1WEpWbDRUeW1EaTRsTzF1X2dNU19sb2pjVEtRb2RYZl9zTW9hTTlBcEk4QmhOQ0djN0M5Ym9ja2w4VU5QaHFJZVc4X1g5REwyYXRIeE9jdnVhb2xEa0xtaFU4ZG9fRHVOdlRQQVhGQy0yS0oxcmVydWNFZ1RRVlp2cG1j?oc=5",
-   "kilde": "The Mirror",
-   "domene": "mirror.co.uk",
-   "publisert": "2026-12-17T18:33:00Z",
-   "via": "Google Nyheter",
-   "i_tittel": true,
-   "niva": "andre",
-   "person": null,
-   "funnet": "2026-12-17T19:45:37Z"
-  },
-  {
    "id": "ad8e4dc577b5e3",
    "type": "nyhet",
    "tittel": "Leipzig-Star Antonio Nusa ist angeblich mit Arsenal einig",
@@ -843,7 +913,7 @@
    "id": "ea40b5443a0b14",
    "type": "nyhet",
    "tittel": "Siste nytt fra lokalsporten",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQXhhT1paZ1k5MmQ4RkFKY3ZEUlNqX2gyTURPSzNLbVlrX3k2TlNqMk9ySktNRWNzUUxPM1E4TmFVdEFTOXpLR2toSTVCcnpHV09oQVJfMC1ISGNMazFkZnJJWHRWb004VUh3QTFNYnFaNkNIekpKNDFoQjg2Q0JDV0ZVa1FtTVFQNnNORUZLTDZRSV81U2lqa2J2NzFldw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ra1djRmt6cGN4VHIzUFNBTW1Fb1BnZEQwdXNRdVdhSnlmcWFELTNua2FrMHcwakZ5QU1XM3VoZG5JS2NTcUpseE9HODlINlJjLTJ5RE9DeXRGM0ZKS2ZCNlR6X2dVYk5VYUhITkJYUQ?oc=5",
    "kilde": "Østlandets Blad",
    "domene": "oblad.no",
    "publisert": "2026-12-17T18:28:41Z",
@@ -875,6 +945,20 @@
    "kilde": "Tu Futbolero",
    "domene": "tufutbolero.com",
    "publisert": "2026-12-17T18:26:51Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-17T19:45:37Z"
+  },
+  {
+   "id": "982d86a6e95fa9",
+   "type": "nyhet",
+   "tittel": "Arsenal and Antonio Nusa 'reach agreement' as RB Leipzig chief speaks out on January deal",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTFAtSTNNbjhPLWxLMWk1WTZXY1k5eDNGRmVsQnI1QUxJWVVNQ1ZVbW9DZEozVjA2LVdzYTNKNmtFMUlzWDNObHJZQmwta3pwNE9INzZYbWFKNjd6ZlloMmI3cThuOFQ5aFA2TnU1UVNiSUtvSmJMRHQzZnM5NDh3TG5IaGJ2YVdVQ0FsVF93RExkZmEtc3BKRGFDMGNGd9IBowFBVV95cUxOdGhzWFJMaGZ1SXdWOGpKNUptclRkdjd4YjJwR1loSnQ1WEpWbDRUeW1EaTRsTzF1X2dNU19sb2pjVEtRb2RYZl9zTW9hTTlBcEk4QmhOQ0djN0M5Ym9ja2w4VU5QaHFJZVc4X1g5REwyYXRIeE9jdnVhb2xEa0xtaFU4ZG9fRHVOdlRQQVhGQy0yS0oxcmVydWNFZ1RRVlp2cG1j?oc=5",
+   "kilde": "The Mirror",
+   "domene": "mirror.co.uk",
+   "publisert": "2026-12-17T18:24:31Z",
    "via": "Google Nyheter",
    "i_tittel": true,
    "niva": "andre",
