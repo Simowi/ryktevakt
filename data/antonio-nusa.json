@@ -1,17 +1,17 @@
 {
  "spiller": "Antonio Nusa",
  "startet": "2026-12-16T14:05:47Z",
- "oppdatert": "2026-12-17T19:45:37Z",
+ "oppdatert": "2026-12-18T00:38:23Z",
  "status": [
   {
    "kilde": "RSS: The Athletic",
    "ok": true,
-   "melding": "1 nye"
+   "melding": "0 nye"
   },
   {
    "kilde": "RSS: The Guardian",
    "ok": true,
-   "melding": "0 nye"
+   "melding": "1 nye"
   },
   {
    "kilde": "RSS: BBC Sport",
@@ -21,7 +21,7 @@
   {
    "kilde": "RSS: Sky Sports",
    "ok": true,
-   "melding": "0 nye"
+   "melding": "1 nye"
   },
   {
    "kilde": "RSS: Arseblog News",
@@ -31,17 +31,17 @@
   {
    "kilde": "Google Nyheter: Engelsk",
    "ok": true,
-   "melding": "14 nye"
+   "melding": "13 nye"
   },
   {
    "kilde": "Google Nyheter: Norsk",
    "ok": true,
-   "melding": "8 nye"
+   "melding": "3 nye"
   },
   {
    "kilde": "Google Nyheter: Tysk",
    "ok": true,
-   "melding": "10 nye"
+   "melding": "6 nye"
   },
   {
    "kilde": "Bluesky: David Ornstein",
@@ -55,6 +55,174 @@
   }
  ],
  "poster": [
+  {
+   "id": "f6334b55d7badb",
+   "type": "nyhet",
+   "tittel": "Antonio Nusa: Leipzig blockiert den Wechsel zu Arsenal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmNmTEc0TGlHdHR1NmVZVm1NUkViQ0tLRTFLQ25pWFVUYW9wZFNaRGxSNXAwUlMwQjFCWXM5T1NxdlJSd2N0SmNXMnhGU3N3cFZlYkJ4M1NYa0JOdWJ3TFFxNkZFaFYxQTc0VGhzRnpTLXJ3NWp3X0x0SENpbnpreXpwRGFHYlRSWlp3VV81VUR4bkFmYmFuZUV0YkRRZ3NOM2hkMlB1RURESk5halZiUEx3dnJOUkk?oc=5",
+   "kilde": "KarloBag.eu",
+   "domene": "karlobag.eu",
+   "publisert": "2026-12-17T23:25:48Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "8bd98e31128d71",
+   "type": "nyhet",
+   "tittel": "RB Leipzig rule out January transfer for Arsenal-linked Nusa",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUgwekFKWHdlSkx1SC1ISlFYOUxueVVlUHRLdkViODhjTzBiR2UxWXBTTFJvclktYmhjaGVhWTgzVmd5T1NEWWxSU0VLOFpKeWV6ejZkc2ZYd3UtTVh4X196VU92eHVpUngzRmRUTGxoeUNYREJKTG5BZFNBeHRvcWxKQnRLX2x4eElJYllaZU5zUQ?oc=5",
+   "kilde": "ESPN",
+   "domene": "espn.com",
+   "publisert": "2026-12-17T23:20:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "19e08310bf5c48",
+   "type": "nyhet",
+   "tittel": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+   "url": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+   "kilde": "Sky Sports",
+   "domene": "skysports.com",
+   "publisert": "2026-12-17T22:58:00Z",
+   "via": "RSS",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "3b63cfd34fe2ab",
+   "type": "nyhet",
+   "tittel": "Why Arsenal’s Antonio Nusa ‘Agreement’ Isn’t All Good News",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkxnT1FacXdRVzRvWlhsOVR4UDdIQ3c1ODJJQWJVUEdqVnJxb0pURzZSWXRka0Eya3QyZzR6VnNuSU5JYUxnekNHN2hNbng5cW03dEh1eDdwY0xfYWxEOXl5b2dWQWFuSHA5Wlh1TDVhOU05OG5ITUhNQzZVQ3ZVYw?oc=5",
+   "kilde": "Sports Illustrated",
+   "domene": "si.com",
+   "publisert": "2026-12-17T22:10:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "56abcff045a0ca",
+   "type": "nyhet",
+   "tittel": "RB Leipzig chief insists Arsenal transfer target Antonio Nusa is going nowhere in January",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2EyU2FxWHZpT1Vpd0huU0JhU294RmFTT3VfeFRvRW0zYWR3eXRrQjlZWEIyRV96WGE1SEtHbU9PaEt2MmZZMF94blZObTg2MjJKcjB6YktzWnhfdWFXUTZfVzczVUY0c1RwUVBFdzM0OGJfaG5MRl9yMXhVQnNZdUh2QU52SnJlb2RBSGRaNWJBSDM1YjFQckdBXzhkckJ6c0ZPbGxIWQ?oc=5",
+   "kilde": "The Independent",
+   "domene": "independent.co.uk",
+   "publisert": "2026-12-17T21:45:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "d4736eea930646",
+   "type": "nyhet",
+   "tittel": "Antonio Nusa transfer ruled out by RB Leipzig amid links with Arsenal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0hEckNXRVVRV0czSWQwTmM4b2xPTkdYWFFicFEyMXEyX3pVRXZaM0NMYzZjUGJvR3FhU2tGZk0zWFZkQ3R4NHNJMmtXMnBraXgxQ0hIUkF1LUx2d2FyWFpqTEhOVmpycm5FNWhiWjBLUGdFU1hZZVZFbmpPWmpnN1ZRdFNjek1EWWpQNW5jemlnN3BCYUdhTC1zRlVsVUxOd0JVUnhyM0NJTDE5Z01LanNYdW5FUVE?oc=5",
+   "kilde": "Thurrock Gazette",
+   "domene": "thurrockgazette.co.uk",
+   "publisert": "2026-12-17T21:31:52Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "3bb88cf3d3851c",
+   "type": "nyhet",
+   "tittel": "Antonio Nusa transfer ruled out by RB Leipzig amid links with Arsenal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdU5tX0pMd1pjLWVpS1o0TFNrRlRSSlhYemxBa3V4NHhRcEo0bjVQdnFPYS1IQUxiUUpITW9fODJEUUxKNVUzMU5ZZTEzUVBlSVNSajBITEFPNDhHTlBmazhXa1NiTWF2UDRld2FUU1N5SXd5bXU4M0ZabmNseFI4bVFmUnhpb19obDZiVjcyaXgxdGhKUmxWaktHRHNpS2gtWC1zR1pqenNnVURrVGJ3aw?oc=5",
+   "kilde": "dudleynews.co.uk",
+   "domene": "dudleynews.co.uk",
+   "publisert": "2026-12-17T21:31:52Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "9649b910eba994",
+   "type": "nyhet",
+   "tittel": "Antonio Nusa transfer ruled out by RB Leipzig amid links with Arsenal",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLXk3OVJoQkY0MUtiVm5SYV9DUXBzcnZkWnJoQ2lkU3R3V0ZaRTZCUExWTUdaQVdSYzUwcEFYX3hyejkwT0ZHNm9NVF92cGxJQWhFTlhpRFFLSlVtQThEd01xdlZZdHFhalk4YWlLLVJKajZoVmc1Rk50aURWNHBtbGlaYklhV3VDLUJQZ18wbmZVYzg4czNKQXBnQ1U0ei1EYzdtalR6Y2NZNi1BZ3NPOHRDX3JxMzQ2R0E?oc=5",
+   "kilde": "Shropshire Star",
+   "domene": "shropshirestar.com",
+   "publisert": "2026-12-17T21:28:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "1dfa83f73a6905",
+   "type": "nyhet",
+   "tittel": "Einigung erzielt – Geht es jetzt bei Antonio Nusa ganz schnell?",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTU1T0thX0xWTlN1dTZSTjRvckZEY3hGbE1WbHpXQ2w0WVE5VFlTT0NpWThNRW5SbjRxS1BrX0VaTC05NmItVkhUeXo3RzVHUDlYM0V0YXp5MDE5SzRhN1BFckx0WlpSUEVaRHlxRGRibk5Id1c2aXo2elB0djMxZzhHZktyTE1mbUUzOTlOSjVhQ2Y5THc?oc=5",
+   "kilde": "fussballdaten.de",
+   "domene": "fussballdaten.de",
+   "publisert": "2026-12-17T20:31:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "e1b764d1b5d0ad",
+   "type": "nyhet",
+   "tittel": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+   "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+   "kilde": "The Guardian",
+   "domene": "theguardian.com",
+   "publisert": "2026-12-17T20:14:44Z",
+   "via": "RSS",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "a16f812baf0b37",
+   "type": "nyhet",
+   "tittel": "Leipzig managing director on Arsenal and PSG target Antonio Nusa: ‘We will keep him beyond the winter transfer window’",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZWszcjNmRk0zaFEtWVV2TE4xV3ZpUWZWdjNkdWNOSFVIVERzU3RwVGxDSi1vTGF5S0ZMQTROMnlObHlKTFlfWWxVcklOcFE0b1hlQUg1akwyRkt2YndsTGhhckl5ZXpOWXhLQ0VKMVlkZ1RTdElxcWx1eEU5dkYzYllZTWwwNjVZTHNNMWstYUdHMTVQemdNNQ?oc=5",
+   "kilde": "Yahoo Sports",
+   "domene": "sports.yahoo.com",
+   "publisert": "2026-12-17T19:48:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "e5ee5b037abe50",
+   "type": "nyhet",
+   "tittel": "Leipzig slår tilbake etter ny Nusa-melding",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM3h0Vjl5OVdRMVpXRWRoWF9fYlptdURrVXNubTM0THZxS1dwSWNxLXEzQlVNdDJ3S0Q3Vk1ZcGhidFZvUkRSeXItWmRzWXM1a3Q5ekVOVUNsM3oxUmVwRk0yZmZQQ3dOZnVtaUpqMGtqMG5DR1BVVDdZZ1pGbnRiT0plTVBSQQ?oc=5",
+   "kilde": "Nettavisen",
+   "domene": "nettavisen.no",
+   "publisert": "2026-12-17T19:34:34Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
   {
    "id": "87c281a8e1b785",
    "type": "nyhet",
@@ -126,6 +294,20 @@
    "funnet": "2026-12-17T19:45:37Z"
   },
   {
+   "id": "ad8e4dc577b5e3",
+   "type": "nyhet",
+   "tittel": "Leipzig-Star Antonio Nusa ist angeblich mit Arsenal einig",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUEk5dXhIWDc2VjUyMTVYQTlFSnF3UU54OFJDWDRJejg2U29aYVgzX1hEeC1vdUo3RG5qU0RIN2FOaXNNN1VmdTczTldydkRmNkUtc2FuOThzeUNMR0s5NV9laEw2bmVMUWlpUFZVU3VoMjJQV1R1VHBUUWNwbG9xMjVHWkxBX0JlbTZ1c19odHppTmdCR0dISGlYYjBCWEZsWUpMd3hVS1VoX0drcm9xOQ?oc=5",
+   "kilde": "Goal.com",
+   "domene": "goal.com",
+   "publisert": "2026-12-17T18:30:33Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
    "id": "fc6fb36d99840d",
    "type": "nyhet",
    "tittel": "Arsenal reach agreement in principle with Antonio Nusa over January transfer",
@@ -182,6 +364,20 @@
    "funnet": "2026-12-17T19:45:37Z"
   },
   {
+   "id": "bc77142e8970fc",
+   "type": "nyhet",
+   "tittel": "Bericht: Leipzig-Star vor Blockbuster-Wechsel in die Premier League",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTjZmd2hya2Z1cHZCZkdTcnNRWDBuNXBpeHdrNkdFdlJfVExOYW9vTldLZEN0ZWJ1Q3h4X3VXVmF6eXZSODJhTlVsSDZILTBhSXNwalJsWmk1LXdaakc0THNJTTlETThNcjBpaVd0MnJTakItelZtZTRjOF93elZBNjl6a1RCTkwtVGJmd1NVNWs?oc=5",
+   "kilde": "90min.de",
+   "domene": "90min.de",
+   "publisert": "2026-12-17T18:14:38Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
    "id": "cd2144c4903292",
    "type": "nyhet",
    "tittel": "\"Grundsätzliche Einigung\": Transferhammer um Antonio Nusa von RB Leipzig wird offenbar konkreter",
@@ -194,6 +390,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T19:45:37Z"
+  },
+  {
+   "id": "3520ef632e9891",
+   "type": "nyhet",
+   "tittel": "Medier: Arsenal jobber for å sikre seg Nusa",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zSWZNNFkxdHNjT05zcHlidmM0VHBHZjRpOWgxckt0T0JXa0tjSHg0enN5WjlpWTdVb3ZIRVdja1diVE5YWS1UaHVlTkljYUFVTmNSaG1KcE1GYW15c0dIRGZYZGZ4blJhZmxmLUhB?oc=5",
+   "kilde": "Radio Haugaland",
+   "domene": "radioh.no",
+   "publisert": "2026-12-17T18:03:13Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "00a82bb7b01ffc",
@@ -306,6 +516,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T19:45:37Z"
+  },
+  {
+   "id": "c402d776ee713f",
+   "type": "nyhet",
+   "tittel": "Sky Sports: - Enig med engelsk gigant",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCcW1TX2N2NmQtOWQzWXFGMkRtbmV1WXJVQ3ltQWNfLXlKaEFSdVYwRG9LblVLWGxKNGlYQWtKbWdSRWdZbHh4Znl0b2V2Y2EtOV9CRVhZeXRWa3l1U3ByLUtPbU1oTnpsNHV5cjVYdDVvUXZ2R2RUcWdPOWtrY0k?oc=5",
+   "kilde": "Dagbladet",
+   "domene": "dagbladet.no",
+   "publisert": "2026-12-17T17:32:55Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "72b6295c7d64e4",
@@ -434,6 +658,20 @@
    "funnet": "2026-12-17T19:45:37Z"
   },
   {
+   "id": "a693187b554a36",
+   "type": "nyhet",
+   "tittel": "Im Tausch mit Nusa: Ex-BVB-Star zurück in die Bundesliga?",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM254NHFJbkZHQW40VWZ1MFZlejJ2S2JnR0U3UnYydFJGblhzRWVma2p5Mi0yTmp5Z2c3end3Mld0N0lKT0VwejJ0R3NEeU5KVW9WZjRIQkRtOFQwMGtMMHdRY0NpT1lCR29IbnFzMlV2dEppVEVDWGRkSDVCTHR0RjQxVQ?oc=5",
+   "kilde": "fussballdaten.de",
+   "domene": "fussballdaten.de",
+   "publisert": "2026-12-17T15:10:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
    "id": "e05c46ea9647c8",
    "type": "nyhet",
    "tittel": "Antonio Nusa: Arsenal und PSG interessiert, Leipzig will 140 Millionen",
@@ -446,6 +684,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T19:45:37Z"
+  },
+  {
+   "id": "5bc36a4cba9e51",
+   "type": "nyhet",
+   "tittel": "Arsenal: RB Leipzig reach decision on selling Antonio Nusa to Gunners in January with 'agreement' struck",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlQxZEN6anRDdWRWVmlTeFpSM211dFM2ZFhCWVVGQ09MZHg4LW5iLVF5LVlLN3ZrZmRzQktNd1VwX0VONUJ1bEljbzlzblFVLUtBcE0yVmV1RVdpRDh2ZHJWV09wU083dDRZOF9MNGtYaXhUeHpNUHAycHhNSllMZGZKSC02SjItRGdFSXdzOV9LMXhEbjZ5d2dPVWo2Y0pvSTZuek1oeExvZjNQNmw0NVpn?oc=5",
+   "kilde": "Football365",
+   "domene": "football365.com",
+   "publisert": "2026-12-17T13:38:17Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "278bf1ebc6d3b2",
@@ -530,6 +782,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T13:10:21Z"
+  },
+  {
+   "id": "973768eee80059",
+   "type": "nyhet",
+   "tittel": "Arsenal's five Antonio Nusa alternatives after eye-watering transfer demand",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckJjN0Nwb1JCeFhjU25aeS1UZHFPeFlwaHRoV2NWdWdka2Y5RXBxMmRxUkFKbFRDRzYtN0ZYSTU1ZlRlUHA5TFc0Vmp5M2duTmxXVTlicGRCSERaZUZnTFNNQUhvME1jWXRWaUdlRURPU05pSE9aNHVDWVRYaHJGOE8xSXVzMlc4T1gtWTZ3?oc=5",
+   "kilde": "AOL.co.uk",
+   "domene": "aol.co.uk",
+   "publisert": "2026-12-17T12:12:55Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "7315afd36a0017",
@@ -670,6 +936,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T13:10:21Z"
+  },
+  {
+   "id": "cddb60ce001789",
+   "type": "nyhet",
+   "tittel": "How Antonio Nusa would transform Arsenal in £100m transfer gamble",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFQwVUFHN2hXUS10OU5TMXhJeGZKRldNN0xuT3N4U1pnbWVwc3BUR1ZOdm82TXpKVEs1TnQ1ZzhfdVd3T3YtX3hrZkpJdldsZndlY19EUG0yc1VyN2sxQ3hGaFpvVUV4ejRnTGZ1c3lNVm13ZG9NWXVETlotMUZCeXlZYXZlT1llNXJXWTdZYU1MYmNXcXhOdVVrUEl1STVJNnQ4RjVfNjBwa3dBMVd3ZG1RaE5XbER3ajA1d0pFTHFzSEk?oc=5",
+   "kilde": "NewsBreak: Local News & Alerts",
+   "domene": "newsbreak.com",
+   "publisert": "2026-12-17T08:09:42Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "952f20e9f9b151",
@@ -1358,6 +1638,20 @@
    "funnet": "2026-12-16T14:11:38Z"
   },
   {
+   "id": "dad54aea47923c",
+   "type": "nyhet",
+   "tittel": "Arsenal or PSG? Antonio Nusa transfer stance revealed as RB Leipzig set massive €100m asking price",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbU9oekNRbnFWUTNhdG1uWUVocGlEVFNIRVJuMlFlZXpvTERTU1ppSFY2YVFKeFVEc1RqVmRjc3ZicEZwWWYxSFV5VVZ4STlfQklqZUd4endsZnEtN0JaMEtrV1NjS3RFOERONDh4RjhDMGFKeG9CcEhfZTllR1BMZlI2MkY3bnlw?oc=5",
+   "kilde": "Yahoo",
+   "domene": "uk.sports.yahoo.com",
+   "publisert": "2026-12-16T09:03:59Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
    "id": "9162cbae35280e",
    "type": "nyhet",
    "tittel": "Arsenal or PSG? Antonio Nusa transfer stance revealed as RB Leipzig set massive €100m asking price",
@@ -1622,6 +1916,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
+   "id": "8466e2db1bf7e7",
+   "type": "nyhet",
+   "tittel": "Ornstein: Antonio Nusa steht bei Arsenal ganz oben auf der Wunschliste",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HLUZkRkhHc1doUUp4czU1bUtpLVpodHJHZ2lkMXBMSUhvYm1RRDhqMERPRE1jMjB1eEFKeUxDcVY0enNOQXRQcFpoWXFJNlU?oc=5",
+   "kilde": "懂球帝",
+   "domene": "m.dongqiudi.com",
+   "publisert": "2026-12-15T23:32:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "gjengitt",
+   "person": "David Ornstein",
+   "funnet": "2026-12-18T00:38:23Z"
   },
   {
    "id": "2eb5651fcff3a7",
@@ -2366,6 +2674,20 @@
    "funnet": "2026-12-16T14:05:47Z"
   },
   {
+   "id": "26ac86d869be6d",
+   "type": "nyhet",
+   "tittel": "Arsenal target Antonio Nusa in January as Leipzig set asking price for winger",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEI1VHpiWXkxYTNtbWU2QVNDZmVEaGUzbW9EZXJnVWljQjFlNHp0XzVnTm1QQ2hQbVJsaVdYSkRNeS1vSmhVcV96QWZSWDVUMXJOU0tlZUQ0bUJKZGRkaWg2VjlZZVZzTkNPQ3o4M0g1c1dVN09iNGZuV3JRUG4xNUYxeDl5NnJPQzZianZodWZnVVRyLTRjQVdKZzNTM0ZkS2poRFZuSGw?oc=5",
+   "kilde": "The Independent",
+   "domene": "independent.co.uk",
+   "publisert": "2026-12-15T12:07:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
    "id": "3563aa5c04e210",
    "type": "nyhet",
    "tittel": "Antonio Nusa has already delivered Premier League verdict amid Arsenal and PSG transfer links",
@@ -2632,24 +2954,10 @@
    "funnet": "2026-12-16T14:05:47Z"
   },
   {
-   "id": "8e7cd60cdbdf73",
-   "type": "nyhet",
-   "tittel": "Arsenal and Chelsea eye 18-year-old Oxford striker – Paper Round",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVEM2NF9XNU9tX0QtNkVkZFR3ekNDMUoxbDNQT3NtTmJWLVZwZFhpRUYxT3BJTWdzbmk4VTc5ODJ3bHJHMnRMUjIzcTF2eTZEX3pZUVBzSFJwVlRoLW5JS3R4dGlKaWpQMVhueVk4SGxUajh0bVJWZWdZeTNoN3hJMklCbjBHRmtBSkNsY3A1bU9TRUVjdmFiLTlYcVNqWFg5Ukdra3daOGVNRlgyN21sa05HYnVmVFM4YXI5Z1BZWFl3aml4cU41WENhVDdaTkdGQUpCcERsRm9VeHp6c0ZtemoyMmZWUnVyT1pDTlJocmNRSDNMRFY5clFsb0dLOWJNX3dUcDNUdEJtN2ZkYXVRUmtrX3NnRmFhS3lCQzVRVHVYSkZjRFFhTHZzSWstSkRQaWQw?oc=5",
-   "kilde": "TNT Sports",
-   "domene": "tntsports.co.uk",
-   "publisert": "2026-12-15T08:00:00Z",
-   "via": "Google Nyheter",
-   "i_tittel": false,
-   "niva": "andre",
-   "person": null,
-   "funnet": "2026-12-16T14:05:47Z"
-  },
-  {
    "id": "2b0dc05001b89b",
    "type": "nyhet",
    "tittel": "Premier League transfer LATEST: Arsenal ready to break records for Antonio Nusa signing",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGR3ZHJwalRZbVdreUJOSllMamttSnhXaFlsd1BlRl9uZEl3Y0FxeHVWZ1JGUGRCU2RUbk03elh4Q2FDR2dsRFlWMmhMSFlwaU5lTWZfdWdYSjQ3MThGWWdPc1VaaVNaQTFaLWw1S1BDZWRsa0FMZkV3YjlCYzFZNE9BLXpBRVc2X21wMnA3QnFIaE00dkhsSTdaVWR2MFdzMml3WTk0c3JmMDJJVEJFamYyTDdxTVJkaWxZNnZTTVZHNDlrWnNzb2JsTy1UOXFY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOODdLOG9GdFp3VFNJcGNIQTBXTERSRmdTX1ZVWF8zWTJGdGI3dHpjd3Q2cFJXa01NMlhrckZBTENBTHBFNTl2bHZ0amwxTHJjVGlvd0IxLURDSUtOelQ2M2tnLVpFRTR6bGpaZHR5RE9velRoazNMY1A5SENnNFJiSzlZOU5RU2stYkVESXJlYjVwSk1uXzYxZ29mZDVNWWRqa0NGX0xMcVBJeTFzRmdSRHRXZEF2WFJGSVhQcTIxNDRLODBMYTVINW5pVEhlb0NoZGc?oc=5",
    "kilde": "Transfermarkt",
    "domene": "transfermarkt.co.uk",
    "publisert": "2026-12-15T08:00:00Z",
@@ -2851,6 +3159,34 @@
    "publisert": "2026-12-14T23:25:28Z",
    "via": "Google Nyheter",
    "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-16T14:05:47Z"
+  },
+  {
+   "id": "5eaa70f1a18c6b",
+   "type": "nyhet",
+   "tittel": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQektWdHI5N2dJclB4MHJ0NDlySUVHT09fcExBM2t2T0RiaHVNYmNzR1pQQkV6blB1U1VtY2RvQ1FTMnhTNzdkdElSLVdLRFN4MGFkWC03NVgyUXB5M0dHdlEwTmtZNXl1X211MEpVd2piRnZXT2tjdS1JNlpSNEF0TmJQZw?oc=5",
+   "kilde": "AOL.co.uk",
+   "domene": "aol.co.uk",
+   "publisert": "2026-12-14T23:25:28Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T00:38:23Z"
+  },
+  {
+   "id": "8e7cd60cdbdf73",
+   "type": "nyhet",
+   "tittel": "Arsenal and Chelsea eye 18-year-old Oxford striker – Paper Round",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVEM2NF9XNU9tX0QtNkVkZFR3ekNDMUoxbDNQT3NtTmJWLVZwZFhpRUYxT3BJTWdzbmk4VTc5ODJ3bHJHMnRMUjIzcTF2eTZEX3pZUVBzSFJwVlRoLW5JS3R4dGlKaWpQMVhueVk4SGxUajh0bVJWZWdZeTNoN3hJMklCbjBHRmtBSkNsY3A1bU9TRUVjdmFiLTlYcVNqWFg5Ukdra3daOGVNRlgyN21sa05HYnVmVFM4YXI5Z1BZWFl3aml4cU41WENhVDdaTkdGQUpCcERsRm9VeHp6c0ZtemoyMmZWUnVyT1pDTlJocmNRSDNMRFY5clFsb0dLOWJNX3dUcDNUdEJtN2ZkYXVRUmtrX3NnRmFhS3lCQzVRVHVYSkZjRFFhTHZzSWstSkRQaWQw?oc=5",
+   "kilde": "TNT Sports",
+   "domene": "tntsports.co.uk",
+   "publisert": "2026-12-14T23:00:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": false,
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-16T14:05:47Z"
