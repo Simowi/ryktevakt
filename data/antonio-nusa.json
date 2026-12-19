@@ -1,7 +1,7 @@
 {
  "spiller": "Antonio Nusa",
  "startet": "2026-12-16T14:05:47Z",
- "oppdatert": "2026-12-19T05:16:47Z",
+ "oppdatert": "2026-12-19T12:14:31Z",
  "status": [
   {
    "kilde": "RSS: The Athletic",
@@ -31,7 +31,7 @@
   {
    "kilde": "Google Nyheter: Engelsk",
    "ok": true,
-   "melding": "3 nye"
+   "melding": "4 nye"
   },
   {
    "kilde": "Google Nyheter: Norsk",
@@ -41,7 +41,7 @@
   {
    "kilde": "Google Nyheter: Tysk",
    "ok": true,
-   "melding": "2 nye"
+   "melding": "1 nye"
   },
   {
    "kilde": "Bluesky: David Ornstein",
@@ -56,6 +56,62 @@
  ],
  "poster": [
   {
+   "id": "fe556c9820e9b3",
+   "type": "nyhet",
+   "tittel": "Arsenal strike Nusa agreement ahead of January - but there's a catch",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaW16MDI3ODRoODF3WjBuS043dlZySjlVdDlkeHdZMHRWY1k3d1BTSUk3Qm5PVndXWXRMaWs5a1hOM2prRUZldm1GeUxrUE8xLXNsLTRWQk9FS0JneFdEbFBydVR1X3lrOHJiX1pjY0p2SU9LRWxJQWc4X3hwcnExN041VGVEdkJqVDdQdHhMazZnMDlhT1BkUGVvZGNpaWRMdjVJOXh3aTFYVWNwbVNTeURKMmRYekF6R0xILTRGbmlQQ0xIUmhtb0ZxYWxKUnowZVMtZ05NNmc3QQ?oc=5",
+   "kilde": "www.footballtransfers.com",
+   "domene": "footballtransfers.com",
+   "publisert": "2026-12-19T12:04:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-19T12:14:31Z"
+  },
+  {
+   "id": "05640428afc692",
+   "type": "nyhet",
+   "tittel": "RB Leipzig ‘aware of Arsenal talks with Nusa’ amid Chelsea hijack fears",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUFyMVdZdGV5bExPUnRWU0luc1dNcXU4d1JTXzdzbmo4SlVnekRlZHdTaFBLY1dFRDFqOUlUWFpvZG5OejlVWGpoMm81bkZ5Uk9iMjNjNC1iMmxWWXpYWVpxYW5XYzhCZVVDQ3JHMHp0NnBoM2FxT2t5Uk9pWGRGWGYtdEZYQTJTaVhWbGRqNlZqclNDMjZReGM0bE8?oc=5",
+   "kilde": "London Evening Standard",
+   "domene": "standard.co.uk",
+   "publisert": "2026-12-19T11:58:54Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-19T12:14:31Z"
+  },
+  {
+   "id": "2a774754bce0cd",
+   "type": "nyhet",
+   "tittel": "Arsenal to force through Antonio Nusa signing as Fabrizio Romano declares 'Arsenal are on it!'",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWHF3WFRBeVRIU1hmSDN1Y1JuVC1KNjh0MkRCTGdIeWV3RE10Q25QR3dzenpzd2JSSW9LSjI0ekQ0Q1o0N04yY005by1TSkRXZFlwaEhiOEY5OElNNVBZNG9UdXZOY2RNTFJUNkJRRTNCWTFvb2hkMjBSNDNOZnBQOVJSOFQxVTNLajFNVmVPeXIxOHhjcmc?oc=5",
+   "kilde": "TEAMtalk",
+   "domene": "teamtalk.com",
+   "publisert": "2026-12-19T09:12:37Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "gjengitt",
+   "person": "Fabrizio Romano",
+   "funnet": "2026-12-19T12:14:31Z"
+  },
+  {
+   "id": "a8df97bd029f1d",
+   "type": "nyhet",
+   "tittel": "Advarer Nusa: – Har ikke klart det",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1BpNFdBUWlsSzZUWXZtVXJDT2pIa3MyWWRrZ1pNdWMyZWsyZERUSENwUmhvV0JVZVc3WXl6S2hpMFB6bV9yY3FtclVJSGRXaTh0Y1VVS3pkU3RqZDJLLVlPeU82LWIwbW1BS1JuQm0yanJGOUJ6aXNoYjJiQU93X1RFMmFuNXNqdGhzaDdSbw?oc=5",
+   "kilde": "Nettavisen",
+   "domene": "nettavisen.no",
+   "publisert": "2026-12-19T06:05:15Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "etablert",
+   "person": null,
+   "funnet": "2026-12-19T12:14:31Z"
+  },
+  {
    "id": "42cb1d186d8f54",
    "type": "nyhet",
    "tittel": "Nusa to feature in ‘final’ RB Leipzig fixture amid Arsenal ‘agreement’",
@@ -68,6 +124,20 @@
    "niva": "etablert",
    "person": null,
    "funnet": "2026-12-19T05:16:47Z"
+  },
+  {
+   "id": "ab44fe659079bf",
+   "type": "nyhet",
+   "tittel": "Arsenal concoct masterplan to sign Antonio Nusa as Romano ‘expects’ move",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ3JYMjhPaGthTnVSRmRsZWxVNXVXX3VkcmFCeVk3Y0p4UXVkNHFTbkhaNl9MUTFTTlU2c0dpcmNHZVM5NndJUnNYeHlsaUppOTlZOUtseXo2TEtodVpsTHZjejc1MUlfQUJFeDYyT0k3aHRoSm9CamMxbG80VnlVVFB1Z282U25nRmlMRXZycFBpS2xDRWxxWTYyeWx5RlA0R3dNVHFWVzNrQQ?oc=5",
+   "kilde": "Football365",
+   "domene": "football365.com",
+   "publisert": "2026-12-18T22:56:08Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "gjengitt",
+   "person": "Fabrizio Romano",
+   "funnet": "2026-12-19T12:14:31Z"
   },
   {
    "id": "b131da9fba3cc8",
@@ -336,20 +406,6 @@
    "funnet": "2026-12-18T17:43:53Z"
   },
   {
-   "id": "4d570488b5d567",
-   "type": "nyhet",
-   "tittel": "Arsenal cannot afford another Sesko with Antonio Nusa",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSU96LVltMm10b182clhjU0ZyWHQ0Zi1YNmNDRENIeVFQeUhFSTVTTzhQS1J6T1ZYRkNzYjBoS0p0SnRxdzdwUml4amV3aU5IOFhmWGJlcTZtZjBoaFdvc0ROYWF2LVY0WEItV1ctc2lJSHBnbXRJbXVhTktiUXVUdFlGZkdwLWFxNlR5M3p3?oc=5",
-   "kilde": "Arsenal Insider",
-   "domene": "arsenalinsider.com",
-   "publisert": "2026-12-18T10:00:00Z",
-   "via": "Google Nyheter",
-   "i_tittel": true,
-   "niva": "andre",
-   "person": null,
-   "funnet": "2026-12-18T17:43:53Z"
-  },
-  {
    "id": "da030829ae99ab",
    "type": "nyhet",
    "tittel": "Arsenal får stjernesignering i fanget – kan utsette Antonio Nusa-fremstøt?",
@@ -474,6 +530,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-18T17:43:53Z"
+  },
+  {
+   "id": "1ec5aad6c2b486",
+   "type": "nyhet",
+   "tittel": "100-Millionen-Ablöse? Leipzigs Nusa muss bis Sommer bleiben",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNS1JTUGtORlRCSndUSjdFLS1Qd0dJVTRoaGk4Yld6RzkzWVoxXzl6NXZjZGo5TUpzNFlJZzJ5UFVsZ08tR25GVzNxbjctUV91ekFaYTJwVEdSdzdWVUdNaWgzSEgzOFUwZjY2cFZWa3ByTEhnTVFGNnE5VU5DUlpwNURJNDU0MllRY2RFa3E4ejJQWEFGaXR2VzExWFhCN0R2R0V4MmxubWhYNHlOZXZQU1R3RmRlT3FE?oc=5",
+   "kilde": "Vodafone live",
+   "domene": "live.vodafone.de",
+   "publisert": "2026-12-18T09:06:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-19T12:14:31Z"
   },
   {
    "id": "9573f5adbf49ce",
@@ -1622,6 +1692,20 @@
    "niva": "andre",
    "person": null,
    "funnet": "2026-12-17T13:10:21Z"
+  },
+  {
+   "id": "4d570488b5d567",
+   "type": "nyhet",
+   "tittel": "Arsenal cannot afford another Sesko with Antonio Nusa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSU96LVltMm10b182clhjU0ZyWHQ0Zi1YNmNDRENIeVFQeUhFSTVTTzhQS1J6T1ZYRkNzYjBoS0p0SnRxdzdwUml4amV3aU5IOFhmWGJlcTZtZjBoaFdvc0ROYWF2LVY0WEItV1ctc2lJSHBnbXRJbXVhTktiUXVUdFlGZkdwLWFxNlR5M3p3?oc=5",
+   "kilde": "Arsenal Insider",
+   "domene": "arsenalinsider.com",
+   "publisert": "2026-12-17T11:00:00Z",
+   "via": "Google Nyheter",
+   "i_tittel": true,
+   "niva": "andre",
+   "person": null,
+   "funnet": "2026-12-18T17:43:53Z"
   },
   {
    "id": "44e79e62375551",
